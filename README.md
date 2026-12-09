@@ -18,9 +18,9 @@ editar cadastros de alunos já existentes na base de dados e excluir alunos da b
 
 ### ⚙️ Configuração de Ambiente
 
-Clone [reporsitorio](https://github.com/EvertnnSantts/APPWEB---IEL) em seu ambiente<br>
+Clone o [repositório](https://github.com/EvertonSantosBR/APPWEB---IEL) em seu ambiente<br>
 ```bash
-git clone https://github.com/EvertnnSantts/APPWEB---IEL
+git clone https://github.com/EvertonSantosBR/APPWEB---IEL
 ```
 [Node.Js](https://nodejs.org/en/download) - necessário para executar o frontend React.<br>
 [NET.SDK](https://dotnet.microsoft.com/pt-br/) - necessário para executar o backend ASP.NET.
@@ -450,27 +450,27 @@ public async Task<Aluno> GetAlunoByCpf(string cpf)
 
 #### Tabela:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EvertnnSantts/APPWEB---IEL/main/IEL/img/tabela.png" alt="Descrição" width="1000" height="600" />
+  <img src="https://raw.githubusercontent.com/EvertonSantosBR/APPWEB---IEL/main/IEL/img/tabela.png" alt="Descrição" width="1000" height="600" />
 </p> <b/>
   
 #### Adicionar Usuario:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EvertnnSantts/APPWEB---IEL/main/IEL/img/adicionar.png" alt="Descrição" width="1000" height="600" />
+  <img src="https://raw.githubusercontent.com/EvertonSantosBR/APPWEB---IEL/main/IEL/img/adicionar.png" alt="Descrição" width="1000" height="600" />
 </p> <b/>
 
 #### Atualizar Usuario:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EvertnnSantts/APPWEB---IEL/main/IEL/img/editar.png" alt="Descrição" width="1000" height="600" />
+  <img src="https://raw.githubusercontent.com/EvertonSantosBR/APPWEB---IEL/main/IEL/img/editar.png" alt="Descrição" width="1000" height="600" />
 </p> <b/>
 
 #### Excluir Usuario:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EvertnnSantts/APPWEB---IEL/main/IEL/img/excluir.png" alt="Descrição" width="1000" height="600" />
+  <img src="https://raw.githubusercontent.com/EvertonSantosBR/APPWEB---IEL/main/IEL/img/excluir.png" alt="Descrição" width="1000" height="600" />
 </p> <b/>
 
 #### Filtro de busca de Usuario:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EvertnnSantts/APPWEB---IEL/main/IEL/img/filtro.png" alt="Descrição" width="1000" height="600" />
+  <img src="https://raw.githubusercontent.com/EvertonSantosBR/APPWEB---IEL/main/IEL/img/filtro.png" alt="Descrição" width="1000" height="600" />
 </p> <b/>
 
 
